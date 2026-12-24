@@ -39,7 +39,7 @@ button.far { min-height: 5rem; font-size: min(1.75rem, 8vw) }
 button.link { min-width: 3rem; background: none; border: 0; padding: .375rem .25rem; text-decoration: underline; text-underline-offset: .15em; text-decoration-thickness: 1.5px }
 button.glyph { background: none; border: 0; padding: 0; width: 3rem; min-width: 3rem; height: 3rem; display: grid; place-items: center }
 button.glyph.big { width: 3.5rem; height: 3.5rem }
-button.step { padding: 0; width: 3rem; min-width: 3rem; height: 3rem; display: grid; place-items: center; background: none; touch-action: none; -webkit-touch-callout: none }
+button.step { padding: 0; width: 3rem; min-width: 3rem; height: 3rem; display: grid; place-items: center; background: none; touch-action: pan-y; -webkit-touch-callout: none }
 button.step.big { width: 4rem; height: 4rem }
 button.step:disabled { color: var(--rule) }
 button.chip { background: none; padding: .5rem .75rem }
