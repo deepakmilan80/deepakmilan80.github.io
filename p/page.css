@@ -11,6 +11,7 @@ h1, h2 { font-weight: 750; font-stretch: 118%; line-height: 1.1; letter-spacing:
 h1 { font-size: min(2rem, 10.5vw) }
 h2 { font-size: min(1.6rem, 9vw); overflow-wrap: break-word }
 h3 { font-size: 1.15rem; font-weight: 750; font-stretch: 110%; margin-top: 1rem }
+a { color: inherit; display: inline-block; padding: .8rem 0; font-weight: 600 }
 .quiet { color: var(--steel) }
 .notice { border-top: 1px solid var(--rule); padding-top: .75rem; margin-top: .75rem }
 section { border-top: 1px solid var(--rule); margin-top: 1.5rem; padding-top: 1rem }
